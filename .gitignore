@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# База данных и резервные копии
+forest.db
+forest_backup_*.db
+*.sqlite
+*.sqlite3
+
+# Экспортированные отчёты
+*.csv
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Настройки редакторов
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
